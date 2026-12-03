@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>M5 backtest results</title>
+<style>body{font:16px/1.5 system-ui;color:#17233a;background:#f3f6fb;margin:0}header{background:#162a54;color:white;padding:38px 0}
+main,header div{max-width:1120px;margin:auto;padding-left:28px;padding-right:28px}h1{font-size:36px;margin:5px 0}h2{font-size:22px}
+.caps{color:#ffda80;text-transform:uppercase;letter-spacing:.12em;font-size:12px}.cards{display:flex;gap:15px;margin:24px 0}
+.card{background:white;border:1px solid #dce4ef;border-radius:13px;padding:18px;flex:1}.card strong{font-size:28px;display:block}
+table{width:100%;border-collapse:collapse;background:white}th,td{padding:12px;text-align:right;border-bottom:1px solid #e5eaf3}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th{background:#eaf0fc;color:#344660}
+.note{color:#465875;font-size:14px}</style><header><div><span class="caps">Historical evaluation · M5 units</span>
+<h1>Ten-week forecast backtest</h1><p>Actual versus frozen predictions across ten covered stores</p></div></header>
+<main><div class="cards"><div class="card">Accuracy · 100 − WAPE<strong>96.77%</strong></div>
+<div class="card">Weekly WAPE<strong>3.23%</strong></div><div class="card">MAE · units / week<strong>9,664</strong></div>
+<div class="card">Coverage<strong>100%</strong></div></div><h2>Weekly results</h2>
+<table><thead><tr><th>Week</th><th>Friday ending</th><th>Actual units</th><th>Predicted units</th><th>Difference</th><th>Accuracy</th></tr></thead><tbody><tr><td>1</td><td>2016-03-18</td><td>297,551</td><td>287,765.51</td><td>-9,785.49</td><td>96.71%</td></tr><tr><td>2</td><td>2016-03-25</td><td>281,241</td><td>272,366.01</td><td>-8,874.99</td><td>96.84%</td></tr><tr><td>3</td><td>2016-04-01</td><td>282,697</td><td>295,514.06</td><td>+12,817.06</td><td>95.47%</td></tr><tr><td>4</td><td>2016-04-08</td><td>309,668</td><td>303,044.39</td><td>-6,623.61</td><td>97.86%</td></tr><tr><td>5</td><td>2016-04-15</td><td>306,203</td><td>296,395.86</td><td>-9,807.14</td><td>96.80%</td></tr><tr><td>6</td><td>2016-04-22</td><td>286,524</td><td>279,209.18</td><td>-7,314.82</td><td>97.45%</td></tr><tr><td>7</td><td>2016-04-29</td><td>285,110</td><td>284,428.87</td><td>-681.13</td><td>99.76%</td></tr><tr><td>8</td><td>2016-05-06</td><td>315,125</td><td>314,774.26</td><td>-350.74</td><td>99.89%</td></tr><tr><td>9</td><td>2016-05-13</td><td>312,451</td><td>297,901.23</td><td>-14,549.77</td><td>95.34%</td></tr><tr><td>10</td><td>2016-05-20</td><td>311,979</td><td>286,147.91</td><td>-25,831.09</td><td>91.72%</td></tr></tbody></table>
+<p class="note">Separate generated report using the recorded M5 evaluation. Difference = prediction − actual. Accuracy = 100 − absolute error / actual × 100.
+Model selected on four development folds. Fixed origin 2016-03-11. See evidence/m5-results.json for unrounded metrics and coverage.</p></main></html>

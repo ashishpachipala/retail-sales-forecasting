@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Explore weekly retail sales, plan forecasts, and share reports.">
+  <title>Retail Forecast · Sales workspace</title>
+  <link href="/style.css" rel="stylesheet">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <a href="#overview" class="brand"><span class="brand-mark" data-icon="logo"></span><span>Retail Forecast<small>Sales workspace</small></span></a>
+      <nav aria-label="Workspace">
+        <p class="nav-label">WORKSPACE</p>
+        <a href="#overview" data-page="overview"><span data-icon="grid"></span>Overview</a>
+        <a href="#history" data-page="history"><span data-icon="bars"></span>Sales history</a>
+        <a href="#forecast" data-page="forecast"><span data-icon="trend"></span>Plan a forecast</a>
+        <a href="#ask" data-page="ask"><span data-icon="message"></span>Ask your data</a>
+        <p class="nav-label">BUSINESS PLANNING</p>
+        <a href="#scenarios" data-page="scenarios"><span data-icon="layers"></span>Events &amp; scenarios</a>
+        <a href="#costs" data-page="costs"><span data-icon="wallet"></span>Costs &amp; profit</a>
+        <p class="nav-label">DATA</p>
+        <a href="#accuracy" data-page="accuracy"><span data-icon="target"></span>Forecast accuracy</a>
+        <a href="#data" data-page="data"><span data-icon="database"></span>Data &amp; settings</a>
+      </nav>
+      <div class="side-footer"><span class="side-indicator"></span><div>Local workspace<small>Independent retail analysis</small></div></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="top-left"><button type="button" id="nav-toggle" class="icon-button mobile-only" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false"><span data-icon="menu"></span></button>
+        <span class="crumb-root">Workspace</span><span class="crumb-divider">/</span><strong id="breadcrumb">Overview</strong></div>
+        <div class="top-right"><span class="status" id="dataset-status"><i></i>Checking data</span><button class="button secondary export-top" id="export" type="button"><span data-icon="share"></span><span>Share report</span></button></div>
+      </header>
+      <main id="main" tabindex="-1">
+        <div id="notice" class="notice" role="status" hidden></div>
+        <div id="page"><section class="loading card">Opening the workspace…</section></div>
+      </main>
+      <footer class="footer"><span>Retail Forecast</span><span>Independent analysis of historical US Walmart data · USD</span></footer>
+    </div>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+</body>
+</html>

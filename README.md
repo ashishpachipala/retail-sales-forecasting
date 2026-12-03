@@ -98,4 +98,3 @@ The project began with a short natural-language request and an architecture spec
 - [M5 Forecasting — Accuracy](https://www.kaggle.com/competitions/m5-forecasting-accuracy) describes the original forecasting competition.
 
 Original data files are excluded from the repository. Review the source dataset terms before redistributing data or using it commercially. This independent project is not affiliated with Walmart.
-
